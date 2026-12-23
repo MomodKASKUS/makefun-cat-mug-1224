@@ -19,6 +19,10 @@ const sections: Array<[string, string[]]> = [
     "Whiskers: dry. A guilty cat would at least have the decency to be damp.",
     "Motive: the mug contained no tuna, no cream, and nothing worth a felony.",
   ]],
+  ["WITNESS STATEMENT", [
+    "The chair saw everything and has chosen silence, which in this house is a confession.",
+    "The table edge admits it was involved. The table edge is always involved.",
+  ]],
   ["PRIME SUSPECT", [
     "Gravity. Present at every falling-object scene since the beginning of time.",
     "Gravity has no alibi, never blinks, and was pulling on that mug all morning.",
