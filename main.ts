@@ -30,6 +30,7 @@ const sections: Array<[string, string[]]> = [
   ["VERDICT", [
     "The cat clearly did not knock over that mug. The cat merely attended its downfall,",
     "provided silent commentary, and would like breakfast served away from the crime scene.",
+    "Case closed. The mop is available for comment and has declined.",
   ]],
 ];
 
